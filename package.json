@@ -1,0 +1,20 @@
+{
+  "name": "deck-attention",
+  "version": "0.1.0",
+  "description": "A tiny local bus that lets Stream Deck plugins, and anything else on your Mac, show what needs your attention in each other's profiles.",
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist", "SPEC.md"],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "check": "tsc --noEmit && npm test",
+    "test": "tsc && node --test test/*.test.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "typescript": "5.9.3"
+  }
+}
