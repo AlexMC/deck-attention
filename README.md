@@ -65,7 +65,7 @@ await openItem(board.items[0]);
 
 Handle the deep link with `streamDeck.system.onDidReceiveDeepLink`: on `/attention/open`, switch to your profile with `streamDeck.profiles.switchToProfile` and show the item named by `ref`.
 
-Install it from GitHub: `npm install github:AlexMC/deck-attention`.
+Install it from npm: `npm install deck-attention`.
 
 ## Develop
 
